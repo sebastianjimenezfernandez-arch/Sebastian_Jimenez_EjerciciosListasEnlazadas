@@ -1,0 +1,17 @@
+# CLion
+.idea/
+cmake-build-*/
+*.cbp
+
+# Ejecutables
+*.exe
+*.out
+*.app
+
+# Compilados
+*.o
+*.obj
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
