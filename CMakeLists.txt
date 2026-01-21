@@ -69,4 +69,10 @@ add_executable(Sebastian_Jimenez_EjerciciosListasEnlazadas main.cpp
         ListaConcatenar.cpp
         ListaConcatenar.h
         ListaDividir.cpp
-        ListaDividir.h)
+        ListaDividir.h
+        ListaRotar.cpp
+        ListaOrdenar.h
+        ListaFiltrar.h
+        ListaEstadisticas.h
+        ListaHistorial.h
+        ListaCircular.cpp)
