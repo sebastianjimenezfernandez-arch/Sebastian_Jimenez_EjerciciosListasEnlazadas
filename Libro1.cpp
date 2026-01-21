@@ -2,9 +2,9 @@
 // Created by gseba on 20/1/2026.
 //
 
-#include "Libro.h"
+#include "Libro1.h"
 
-Libro::Libro(string i,string t,string a,int an,bool d){
+Libro1::Libro1(string i,string t,string a,int an,bool d){
     isbn=i;
     titulo=t;
     autor=a;
@@ -12,7 +12,7 @@ Libro::Libro(string i,string t,string a,int an,bool d){
     disponible=d;
 }
 
-string Libro::toString() const {
+string Libro1::toString() const {
     stringstream ss;
     ss << "Titulo: " << titulo << endl;
     ss << "Autor: " << autor << endl;
@@ -22,18 +22,18 @@ string Libro::toString() const {
 
 }
 
-string Libro::getISBN() {
+string Libro1::getISBN() {
     return isbn;
 }
-string Libro::getTitulo() {
+string Libro1::getTitulo() {
     return titulo;
 }
-string Libro::getAutor() {
+string Libro1::getAutor() {
     return autor;
 }
-bool Libro::isDisponible() {
+bool Libro1::isDisponible() {
     return disponible;
 }
-void Libro::setDisponible(bool d) {
+void Libro1::setDisponible(bool d) {
     disponible=d;
 }

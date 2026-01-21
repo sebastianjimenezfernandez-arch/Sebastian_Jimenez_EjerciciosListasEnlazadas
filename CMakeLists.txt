@@ -34,10 +34,10 @@ add_executable(Sebastian_Jimenez_EjerciciosListasEnlazadas main.cpp
         Producto.h
         ListaProductos.cpp
         ListaProductos.h
-        Libro.cpp
-        Libro.h
-        ListaBiblioteca.cpp
-        ListaBiblioteca.h
+        Libro1.cpp
+        Libro1.h
+        ListaBiblioteca1.cpp
+        ListaBiblioteca1.h
         Carro.cpp
         Carro.h
         ListaCarros.cpp
@@ -75,4 +75,13 @@ add_executable(Sebastian_Jimenez_EjerciciosListasEnlazadas main.cpp
         ListaFiltrar.h
         ListaEstadisticas.h
         ListaHistorial.h
-        ListaCircular.cpp)
+        ListaCircular.cpp
+        Libro2.cpp
+        Libro2.h
+        ListaBiblioteca.cpp
+        ListaInventario2.cpp
+        Producto2.cpp
+        ListaOrdenar.cpp
+        ListaFiltrar.cpp
+        ListaEstadisticas.cpp
+        ListaHistorial.cpp)

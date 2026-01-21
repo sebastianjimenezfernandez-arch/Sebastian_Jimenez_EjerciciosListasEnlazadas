@@ -1,37 +1,45 @@
 //
-// Created by gseba on 20/1/2026.
+// Created by gseba on 21/1/2026.
 //
 
 #ifndef SEBASTIAN_JIMENEZ_EJERCICIOSLISTASENLAZADAS_LISTABIBLIOTECA_H
 #define SEBASTIAN_JIMENEZ_EJERCICIOSLISTASENLAZADAS_LISTABIBLIOTECA_H
-#include "Libro.h"
+
+#include "Libro2.h"
+#include <sstream>
+using namespace std;
 
 class ListaBiblioteca {
 private:
     struct Nodo {
-        Libro* valor;
+        Libro2* libro;
         Nodo* siguiente;
-        Nodo(Libro* v, Nodo* s=nullptr){ valor=v; siguiente=s; }
+        
+        Nodo(Libro2* l, Nodo* sig = nullptr){ libro = l; siguiente = sig; }
     };
-
+    
     Nodo* primero;
-    Nodo* ultimo;
-    int cant;
+    int cantidad;
 
 public:
     ListaBiblioteca();
     ~ListaBiblioteca();
+    
+    bool vacia() const;
+    int getCantidad() const;
     string toString() const;
-
-    void agregarLibro(Libro* l);
-    Libro* buscarPorISBN(string isbn);
-    Libro* buscarPorTitulo(string titulo);
-    int contarLibrosPorAutor(string autor);
+    
+    void agregarLibro(Libro2* l);
+    Libro2* buscarPorISBN(string isbn);
+    void prestarLibro(string isbn, string usuario);
+    void devolverLibro(string isbn);
     int contarDisponibles();
-    bool prestarLibro(string isbn);
-    bool devolverLibro(string isbn);
+    int contarPrestados();
+    ListaBiblioteca* librosPorCategoria(string categoria);
     ListaBiblioteca* librosPorAutor(string autor);
+    double valorTotalBiblioteca();
+    Libro2* libroMasAntiguo();
+    Libro2* libroMasReciente();
 };
-
 
 #endif //SEBASTIAN_JIMENEZ_EJERCICIOSLISTASENLAZADAS_LISTABIBLIOTECA_H

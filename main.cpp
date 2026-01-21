@@ -1,4 +1,5 @@
 #include <iostream>
+#include "ListaBiblioteca.h"
 #include "ListaEnteros.h"
 #include "ListaBusqueda.h"
 #include "ListaCaracteres.h"
@@ -11,7 +12,7 @@
 #include "ListaPersonas.h"
 #include "ListaEstudiantes.h"
 #include "ListaProductos.h"
-#include "ListaBiblioteca.h"
+#include "ListaBiblioteca1.h"
 #include "ListaCarros.h"
 #include "ListaEmpleados.h"
 #include "ListaFacturas.h"
@@ -22,6 +23,16 @@
 #include "ListaComparar.h"
 #include "ListaConcatenar.h"
 #include "ListaDividir.h"
+#include "ListaRotar.h"
+#include "ListaOrdenar.h"
+#include "ListaFiltrar.h"
+#include "ListaEstadisticas.h"
+#include "ListaHistorial.h"
+#include "ListaCircular.h"
+#include "ListaBiblioteca.h"
+#include "ListaInventario2.h"
+#include "Producto2.h"
+
 
 int main() {
     /*cout << "=== Ejercicio #1 ===\n";
@@ -855,6 +866,215 @@ int main() {
     delete mitad1;
     delete mitad2;
     delete nueva;*/
+
+    /*cout << "=== Ejercicio #25 - Lista Rotar ===" << endl;
+    ListaRotar lista25;
+
+    lista25.agregar(1);
+    lista25.agregar(2);
+    lista25.agregar(3);
+    lista25.agregar(4);
+    lista25.agregar(5);
+
+    cout << "Lista original: " << lista25.toString() << endl;
+
+    lista25.rotarIzquierda(2);
+    cout << "Rotar izquierda 2: " << lista25.toString() << endl;
+
+    lista25.rotarDerecha(1);
+    cout << "Rotar derecha 1: " << lista25.toString() << endl;
+
+    lista25.rotarHasta(4);
+    cout << "Rotar hasta 4: " << lista25.toString() << endl << endl;*/
+
+    /*cout << "=== Ejercicio #26 - Lista Ordenar ===" << endl;
+    ListaOrdenar lista26;
+
+    lista26.agregar(4);
+    lista26.agregar(1);
+    lista26.agregar(7);
+    lista26.agregar(3);
+    lista26.agregar(2);
+
+    cout << "Lista original: " << lista26.toString() << endl;
+    cout << "Esta ordenada? " << (lista26.estaOrdenada() ? "Si" : "No") << endl;
+
+    lista26.ordenarBurbuja();
+    cout << "Ordenar burbuja: " << lista26.toString() << endl;
+    cout << "Esta ordenada? " << (lista26.estaOrdenada() ? "Si" : "No") << endl;
+
+    lista26.agregar(6);
+    lista26.agregar(0);
+    cout << "Agregar 6 y 0: " << lista26.toString() << endl;
+
+    lista26.ordenarSeleccion();
+    cout << "Ordenar seleccion: " << lista26.toString() << endl;
+
+    lista26.agregar(5);
+    lista26.agregar(9);
+
+    lista26.ordenarInsercion();
+    cout << "Ordenar insercion: " << lista26.toString() << endl << endl;*/
+
+    /*cout << "=== Ejercicio #27 - Lista Filtrar ===" << endl;
+    ListaFiltrar lista27;
+
+    lista27.agregar(1);
+    lista27.agregar(2);
+    lista27.agregar(3);
+    lista27.agregar(4);
+    lista27.agregar(5);
+    lista27.agregar(6);
+
+    cout << "Lista original: " << lista27.toString() << endl;
+
+    ListaFiltrar* pares = lista27.filtrarPares();
+    cout << "Filtrar pares: " << pares->toString() << endl;
+
+    ListaFiltrar* impares = lista27.filtrarImpares();
+    cout << "Filtrar impares: " << impares->toString() << endl;
+
+    ListaFiltrar* mayores = lista27.filtrarMayores(3);
+    cout << "Filtrar mayores que 3: " << mayores->toString() << endl;
+
+    ListaFiltrar* menores = lista27.filtrarMenores(4);
+    cout << "Filtrar menores que 4: " << menores->toString() << endl << endl;
+
+    delete pares;
+    delete impares;
+    delete mayores;
+    delete menores;*/
+
+    /*cout << "=== Ejercicio #28 - Lista Estadisticas ===" << endl;
+    ListaEstadisticas lista28;
+
+    lista28.agregar(2);
+    lista28.agregar(4);
+    lista28.agregar(4);
+    lista28.agregar(6);
+    lista28.agregar(8);
+    lista28.agregar(10);
+
+    cout << "Lista: " << lista28.toString() << endl;
+    cout << "Moda: " << lista28.moda() << endl;
+    cout << "Mediana: " << lista28.mediana() << endl;
+    cout << "Rango: " << lista28.rango() << endl;
+    cout << "Desviacion estandar: " << lista28.desviacionEstandar() << endl;
+
+    ListaEstadisticas* top = lista28.obtenerTopN(3);
+    cout << "Top 3: " << top->toString() << endl << endl;
+
+    delete top;*/
+
+    /*cout << "=== Ejercicio #29 - Lista Historial ===" << endl;
+    ListaHistorial lista29;
+
+    lista29.agregar(10);
+    lista29.agregar(20);
+    lista29.agregar(30);
+
+    cout << "Lista: " << lista29.toString() << endl;
+    cout << "Historial disponible: " << lista29.historialDisponible() << endl;
+
+    lista29.deshacer();
+    cout << "Deshacer: " << lista29.toString() << endl;
+
+    lista29.rehacer();
+    cout << "Rehacer: " << lista29.toString() << endl;
+
+    lista29.limpiarHistorial();
+    cout << "Historial limpiado" << endl;
+    cout << "Historial disponible: " << lista29.historialDisponible() << endl << endl;*/
+
+    /*cout << "=== Ejercicio #30 - Lista Circular ===" << endl;
+    ListaCircular lista30;
+
+    lista30.agregar(10);
+    lista30.agregar(20);
+    lista30.agregar(30);
+    lista30.agregar(40);
+
+    cout << "Lista: " << lista30.toString() << endl;
+    cout << "Cantidad de elementos: " << lista30.contarElementos() << endl;
+
+    cout << "Buscar 20: " << (lista30.buscar(20) ? "Encontrado" : "No encontrado") << endl;
+    cout << "Buscar 50: " << (lista30.buscar(50) ? "Encontrado" : "No encontrado") << endl;
+
+    lista30.eliminar(20);
+    cout << "Eliminar 20: " << lista30.toString() << endl;
+    cout << "Cantidad de elementos: " << lista30.contarElementos() << endl;
+
+    lista30.recorrerCompleto();
+    cout << "Recorrido completo ejecutado" << endl << endl;*/
+
+    /*cout << "=== Ejercicio #31 - Biblioteca ===" << endl;
+    ListaBiblioteca biblioteca;
+
+    Libro2* l1 = new Libro2("001", "El Quijote", "Cervantes", 1605, true, "Clasicos", 25.5);
+    Libro2* l2 = new Libro2("002", "1984", "Orwell", 1949, true, "Ficcion", 30.0);
+    Libro2* l3 = new Libro2("003", "Cien Anos de Soledad", "Garcia Marquez", 1967, false, "Clasicos", 28.0);
+
+    biblioteca.agregarLibro(l1);
+    biblioteca.agregarLibro(l2);
+    biblioteca.agregarLibro(l3);
+
+    cout << "Libros disponibles: " << biblioteca.contarDisponibles() << endl;
+
+    biblioteca.prestarLibro("001", "Juan");
+    cout << "Prestar libro 001 a Juan" << endl;
+    cout << "Libros disponibles: " << biblioteca.contarDisponibles() << endl;
+    cout << "Libros prestados: " << biblioteca.contarPrestados() << endl;
+
+    biblioteca.devolverLibro("001");
+    cout << "Devolver libro 001" << endl;
+    cout << "Libros disponibles: " << biblioteca.contarDisponibles() << endl;
+
+    cout << "Valor total biblioteca: " << biblioteca.valorTotalBiblioteca() << endl;
+
+    Libro2* antiguo = biblioteca.libroMasAntiguo();
+    if (antiguo)
+        cout << "Libro mas antiguo: " << antiguo->getTitulo() << " (" << antiguo->getAnio() << ")" << endl;
+
+    Libro2* reciente = biblioteca.libroMasReciente();
+    if (reciente)
+        cout << "Libro mas reciente: " << reciente->getTitulo() << " (" << reciente->getAnio() << ")" << endl;
+
+    ListaBiblioteca* clasicos = biblioteca.librosPorCategoria("Clasicos");
+    cout << "Libros de categoria Clasicos: " << clasicos->getCantidad() << endl << endl;
+
+    delete clasicos;*/
+
+    /*cout << "=== Ejercicio #32 - Inventario ===" << endl;
+    ListaInventario2 inventario;
+
+    Producto2* p1 = new Producto2("001", "Laptop", 500.0, 10, "Electronica", "ProveedorA");
+    Producto2* p2 = new Producto2("002", "Mouse", 25.0, 0, "Electronica", "ProveedorB");
+    Producto2* p3 = new Producto2("003", "Teclado", 50.0, 15, "Electronica", "ProveedorA");
+
+    inventario.agregarProducto(p1);
+    inventario.agregarProducto(p2);
+    inventario.agregarProducto(p3);
+
+    cout << "Cantidad de productos: " << inventario.getCantidad() << endl;
+    cout << "Productos agotados: " << inventario.productosAgotados() << endl;
+    cout << "Valor total inventario: " << inventario.valorTotalInventario() << endl;
+
+    cout << "Vender 5 laptops: " << (inventario.venderProducto("001", 5) ? "Vendido" : "Stock insuficiente") << endl;
+    cout << "Vender 3 teclados: " << (inventario.venderProducto("003", 3) ? "Vendido" : "Stock insuficiente") << endl;
+
+    cout << "Reponer 20 mouse: " << (inventario.reponerProducto("002", 20) ? "Repuesto" : "Producto no encontrado") << endl;
+
+    cout << "Productos agotados: " << inventario.productosAgotados() << endl;
+    cout << "Valor total inventario: " << inventario.valorTotalInventario() << endl;
+
+    Producto2* masVendido = inventario.productoMasVendido();
+    if (masVendido)
+        cout << "Producto mas vendido: " << masVendido->getNombre() << " (" << masVendido->getVentas() << " unidades)" << endl;
+
+    ListaInventario2* proveedorA = inventario.productosPorProveedor("ProveedorA");
+    cout << "Productos de ProveedorA: " << proveedorA->getCantidad() << endl << endl;
+
+    delete proveedorA;*/
 
 
 
