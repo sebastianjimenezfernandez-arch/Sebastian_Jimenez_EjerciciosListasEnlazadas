@@ -1227,10 +1227,10 @@ int main() {
     else
         cursos.agregarCurso(c4);
 
-    cout << "Promedio de creditos: " << cursos.promedioCreditos() << endl << endl;
+    cout << "Promedio de creditos: " << cursos.promedioCreditos() << endl << endl;*/
 
 
-    cout << "=== Ejercicio #38 - Transacciones Bancarias ===" << endl;*/
+    /*cout << "=== Ejercicio #38 - Transacciones Bancarias ===" << endl;
     ListaTransacciones2 transacciones;
 
     Transaccion2* t1 = new Transaccion2(1, "deposito", 50000.0, "2024-05-10", "Cuenta001", "Cuenta002");
@@ -1256,7 +1256,7 @@ int main() {
     ListaTransacciones2* porFecha = transacciones.transaccionesPorFecha("2024-05-11");
     cout << "Transacciones del 2024-05-11: " << porFecha->getCantidad() << endl << endl;
 
-    delete porFecha;
+    delete porFecha;*/
 
 
     /*cout << "=== Ejercicio #39 - Gestion de Proyectos ===" << endl;
