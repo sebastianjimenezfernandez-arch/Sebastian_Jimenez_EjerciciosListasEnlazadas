@@ -32,6 +32,15 @@
 #include "ListaBiblioteca.h"
 #include "ListaInventario2.h"
 #include "Producto2.h"
+#include "ListaEstudiantes2.h"
+#include "ListaReservas2.h"
+#include "ListaFacturas2.h"
+#include "ListaEmpleados2.h"
+#include "ListaCursos2.h"
+#include "ListaTransacciones2.h"
+#include "ListaProyectos.h"
+#include "ListaEventos.h"
+#include "ListaEntradas.h"
 
 
 int main() {
@@ -1076,7 +1085,232 @@ int main() {
 
     delete proveedorA;*/
 
+    /*cout << "=== Ejercicio #33 - Gestion de Estudiantes ===" << endl;
 
+    ListaEstudiantes2 estudiantes;
+
+    Estudiante2* e1 = new Estudiante2("001", "Ana Lopez", 20, 85.5, "Informatica", 2);
+    Estudiante2* e2 = new Estudiante2("002", "Luis Rojas", 22, 92.0, "Informatica", 4);
+    Estudiante2* e3 = new Estudiante2("003", "Maria Perez", 21, 78.0, "Matematicas", 3);
+    Estudiante2* e4 = new Estudiante2("004", "Juan Mora", 19, 65.0, "Informatica", 1);
+
+    estudiantes.agregarEstudiante(e1);
+    estudiantes.agregarEstudiante(e2);
+    estudiantes.agregarEstudiante(e3);
+    estudiantes.agregarEstudiante(e4);
+
+    cout << "Cantidad de estudiantes: " << estudiantes.getCantidad() << endl;
+    cout << "Promedio general: " << estudiantes.promedioGeneral() << endl;
+    cout << "Promedio Informatica: " << estudiantes.promedioPorCarrera("Informatica") << endl;
+    cout << "Estudiantes en semestre 2: " << estudiantes.contarPorSemestre(2) << endl;
+
+    Estudiante2* mejor = estudiantes.mejorEstudiantePorCarrera("Informatica");
+    if (mejor)
+        cout << "Mejor estudiante Informatica: " << mejor->getNombre() << " (" << mejor->getPromedio() << ")" << endl;
+
+    ListaEstudiantes2* aprobados = estudiantes.estudiantesAprobados(70.0);
+    cout << "Estudiantes aprobados (>=70): " << aprobados->getCantidad() << endl;
+
+    estudiantes.aplicarCurva(5.0);
+    cout << "Promedio despues de curva 5%: " << estudiantes.promedioGeneral() << endl << endl;
+
+    delete aprobados;*/
+
+
+    /*cout << "=== Ejercicio #34 - Reservas de Hotel ===" << endl;
+    ListaReservas2 reservas;
+
+    Reserva2* r1 = new Reserva2(1, "Ana Martinez", "2026-02-01", "2026-02-05", 101, 200.0, "pendiente");
+    Reserva2* r2 = new Reserva2(2, "Luis Vargas", "2026-02-02", "2026-02-06", 102, 350.0, "pendiente");
+    Reserva2* r3 = new Reserva2(3, "Ana Martinez", "2026-02-10", "2026-02-15", 103, 150.0, "pendiente");
+
+    reservas.crearReserva(r1);
+    reservas.crearReserva(r2);
+    reservas.crearReserva(r3);
+
+    cout << "Cantidad de reservas: " << reservas.getCantidad() << endl;
+
+    reservas.confirmarReserva(1);
+    reservas.confirmarReserva(2);
+    reservas.cancelarReserva(3);
+
+    cout << "Ingresos totales: " << reservas.ingresosTotales() << endl;
+    cout << "Reservas activas: " << reservas.contarReservasActivas() << endl;
+
+    ListaReservas2* anaReservas = reservas.reservasPorCliente("Ana Martinez");
+    cout << "Reservas de Ana Martinez: " << anaReservas->getCantidad() << endl;
+
+    Reserva2* mayor = reservas.reservaConMayorMonto();
+    if (mayor)
+        cout << "Reserva con mayor monto: ID " << mayor->getId() << " ($" << mayor->getMonto() << ")" << endl << endl;
+
+    delete anaReservas;*/
+
+
+    /*cout << "=== Ejercicio #35 - Sistema de Facturacion ===" << endl;
+    ListaFacturas2 facturas;
+
+    Factura2* f1 = new Factura2(1001, "Juan Perez", "2026-01-19");
+    f1->agregarLinea(new LineaFactura("Laptop", 2, 500.0));
+    f1->agregarLinea(new LineaFactura("Mouse", 5, 25.0));
+
+    Factura2* f2 = new Factura2(1002, "Ana Gomez", "2026-01-19");
+    f2->agregarLinea(new LineaFactura("Teclado", 3, 50.0));
+
+    Factura2* f3 = new Factura2(1003, "Juan Perez", "2026-01-20");
+    f3->agregarLinea(new LineaFactura("Monitor", 1, 300.0));
+
+    facturas.agregarFactura(f1);
+    facturas.agregarFactura(f2);
+    facturas.agregarFactura(f3);
+
+    cout << "Cantidad de facturas: " << facturas.getCantidad() << endl;
+    cout << "Total facturado: " << facturas.totalFacturado() << endl;
+    cout << "Total por Juan Perez: " << facturas.totalPorCliente("Juan Perez") << endl;
+    cout << "Facturas de Juan Perez: " << facturas.contarFacturasPorCliente("Juan Perez") << endl;
+
+    Factura2* mayorF = facturas.facturaMayor();
+    if (mayorF)
+        cout << "Factura mayor: #" << mayorF->getNumero() << " ($" << mayorF->getTotal() << ")" << endl;
+
+    cout << "Promedio facturacion: " << facturas.promedioFacturacion() << endl << endl;*/
+
+    /*cout << "=== Ejercicio #36 - Gestion de Empleados ===" << endl;
+    ListaEmpleados2 empleados;
+
+    Empleado2* emp1 = new Empleado2(1, "Ana Solis", 9000.0, "Recursos Humanos", "Gerente", "2020-01-15");
+    Empleado2* emp2 = new Empleado2(2, "Luis Mora", 12000.0, "Ingenieria", "Senior Dev", "2018-05-20");
+    Empleado2* emp3 = new Empleado2(3, "Maria Castro", 8000.0, "Contabilidad", "Contador", "2021-03-10");
+    Empleado2* emp4 = new Empleado2(4, "Carlos Ruiz", 10000.0, "Ingenieria", "Dev", "2019-07-01");
+
+    empleados.contratarEmpleado(emp1);
+    empleados.contratarEmpleado(emp2);
+    empleados.contratarEmpleado(emp3);
+    empleados.contratarEmpleado(emp4);
+
+    cout << "Cantidad de empleados: " << empleados.getCantidad() << endl;
+    cout << "Salario total: " << empleados.salarioTotal() << endl;
+    cout << "Salario promedio: " << empleados.salarioPromedio() << endl;
+    cout << "Salario promedio Ingenieria: " << empleados.salarioPromedioPorDepto("Ingenieria") << endl;
+    cout << "Empleados en Ingenieria: " << empleados.contarPorDepartamento("Ingenieria") << endl;
+
+    Empleado2* mejorPagado = empleados.empleadoMejorPagado();
+    if (mejorPagado)
+        cout << "Empleado mejor pagado: " << mejorPagado->getNombre() << " ($" << mejorPagado->getSalario() << ")" << endl;
+
+    empleados.aumentarSalario(10.0);
+    cout << "Salario promedio tras aumento 10%: " << empleados.salarioPromedio() << endl << endl;*/
+
+
+    /*cout << "=== Ejercicio #37 - Gestion de Cursos ===" << endl;
+    ListaCursos2 cursos;
+
+    Curso2* c1 = new Curso2("INF101", "Programacion I", 4, "Juan Perez", "L-M 8-10", "310");
+    Curso2* c2 = new Curso2("MAT202", "Calculo II", 5, "Maria Lopez", "M-J 10-12", "203");
+    Curso2* c3 = new Curso2("HIS110", "Historia", 3, "Juan Perez", "K-V 14-16", "221");
+    Curso2* c4 = new Curso2("FIS201", "Fisica I", 4, "Carlos Ruiz", "L-M 8-10", "132");
+
+    cursos.agregarCurso(c1);
+    cursos.agregarCurso(c2);
+    cursos.agregarCurso(c3);
+
+    cout << "Cantidad de cursos: " << cursos.getCantidad() << endl;
+    cout << "Total creditos: " << cursos.totalCreditos() << endl;
+    cout << "Cursos de Juan Perez: " << cursos.contarPorProfesor("Juan Perez") << endl;
+
+    Curso2* mayorCreditos = cursos.cursoConMasCreditos();
+    if (mayorCreditos)
+        cout << "Curso con mas creditos: " << mayorCreditos->getNombre() << " (" << mayorCreditos->getCreditos() << ")" << endl;
+
+    if (cursos.hayConflictoHorario(c4))
+        cout << "Conflicto de horario detectado con " << c4->getCodigo() << endl;
+    else
+        cursos.agregarCurso(c4);
+
+    cout << "Promedio de creditos: " << cursos.promedioCreditos() << endl << endl;
+
+
+    cout << "=== Ejercicio #38 - Transacciones Bancarias ===" << endl;*/
+    ListaTransacciones2 transacciones;
+
+    Transaccion2* t1 = new Transaccion2(1, "deposito", 50000.0, "2024-05-10", "Cuenta001", "Cuenta002");
+    Transaccion2* t2 = new Transaccion2(2, "retiro", 20000.0, "2024-05-11", "Cuenta002", "Cuenta003");
+    Transaccion2* t3 = new Transaccion2(3, "transferencia", 30000.0, "2024-05-11", "Cuenta001", "Cuenta003");
+    Transaccion2* t4 = new Transaccion2(4, "deposito", 15000.0, "2024-05-12", "Cuenta001", "Cuenta002");
+
+    transacciones.registrarTransaccion(t1);
+    transacciones.registrarTransaccion(t2);
+    transacciones.registrarTransaccion(t3);
+    transacciones.registrarTransaccion(t4);
+
+    cout << "Cantidad de transacciones: " << transacciones.getCantidad() << endl;
+    cout << "Monto total: " << transacciones.montoTotal() << endl;
+    cout << "Monto en depositos: " << transacciones.montoPorTipo("deposito") << endl;
+    cout << "Cantidad de depositos: " << transacciones.contarPorTipo("deposito") << endl;
+    cout << "Monto por Cuenta001: " << transacciones.montoPorCuenta("Cuenta001") << endl;
+
+    Transaccion2* mayorT = transacciones.transaccionMayor();
+    if (mayorT)
+        cout << "Transaccion mayor: ID " << mayorT->getId() << " ($" << mayorT->getMonto() << ")" << endl;
+
+    ListaTransacciones2* porFecha = transacciones.transaccionesPorFecha("2024-05-11");
+    cout << "Transacciones del 2024-05-11: " << porFecha->getCantidad() << endl << endl;
+
+    delete porFecha;
+
+
+    /*cout << "=== Ejercicio #39 - Gestion de Proyectos ===" << endl;
+    ListaProyectos proyectos;
+
+    Proyecto* p1 = new Proyecto("PR01", "Sistema Ventas", "2024-01-01", "2024-06-01");
+    Proyecto* p2 = new Proyecto("PR02", "App Movil", "2024-02-01", "2024-08-01");
+
+    proyectos.agregarProyecto(p1);
+    proyectos.agregarProyecto(p2);
+
+    proyectos.agregarTareaAProyecto("PR01", new Tarea(1, "Disenar Interfaz", "pendiente", "Rodrigo", "2024-03-01", 1));
+    proyectos.agregarTareaAProyecto("PR01", new Tarea(2, "Backend", "pendiente", "Mario", "2024-04-01", 2));
+    proyectos.agregarTareaAProyecto("PR02", new Tarea(3, "Interfaz", "pendiente", "Alberto", "2024-05-01", 1));
+
+    proyectos.completarTarea("PR01", 1);
+
+    cout << "Cantidad de proyectos: " << proyectos.getCantidad() << endl;
+    cout << "Tareas completadas: " << proyectos.contarTareasPorEstado("completada") << endl;
+    cout << "Tareas de Rodrigo: " << proyectos.contarTareasPorResponsable("Rodrigo") << endl;
+
+    Proyecto* mayorP = proyectos.proyectoConMasTareas();
+    if (mayorP)
+        cout << "Proyecto con mas tareas: " << mayorP->getNombre() << " (" << mayorP->contarTareas() << " tareas)" << endl << endl;*/
+
+
+    /*cout << "=== Ejercicio #40 - Venta de Entradas ===" << endl;
+    ListaEventos eventos;
+    ListaEntradas entradas;
+
+    Evento* ev1 = new Evento("EV001", "Concierto Rock", "2024-07-10", "Estadio Nacional", 5, 2500.0);
+    Evento* ev2 = new Evento("EV002", "Obra Teatro", "2024-08-05", "Auditorio Nacional", 3, 1500.0);
+
+    eventos.crearEvento(ev1);
+    eventos.crearEvento(ev2);
+
+    entradas.venderEntrada("EV001", new Entrada(1, "EV001", "Ana Morales", "2024-06-01", 2500.0), &eventos);
+    entradas.venderEntrada("EV001", new Entrada(2, "EV001", "Luis Castro", "2024-06-02", 2500.0), &eventos);
+    entradas.venderEntrada("EV001", new Entrada(3, "EV001", "Maria Solis", "2024-06-03", 2500.0), &eventos);
+    entradas.venderEntrada("EV002", new Entrada(4, "EV002", "Carlos Ruiz", "2024-06-05", 1500.0), &eventos);
+
+    cout << "Cantidad de eventos: " << eventos.getCantidad() << endl;
+    cout << "Cantidad de entradas vendidas: " << entradas.getCantidad() << endl;
+    cout << "Entradas vendidas EV001: " << entradas.entradasVendidas("EV001") << endl;
+    cout << "Entradas disponibles EV001: " << entradas.entradasDisponibles("EV001", &eventos) << endl;
+    cout << "Ingresos totales: " << entradas.ingresosTotales() << endl;
+    cout << "Ingresos por EV001: " << entradas.ingresosPorEvento("EV001") << endl;
+
+    Evento* masVendido = entradas.eventoMasVendido(&eventos);
+    if (masVendido)
+        cout << "Evento mas vendido: " << masVendido->getNombre() << endl;
+
+    entradas.cancelarEntrada(3);
+    cout << "Entradas tras cancelacion: " << entradas.getCantidad() << endl << endl;*/
 
     return 0;
 }

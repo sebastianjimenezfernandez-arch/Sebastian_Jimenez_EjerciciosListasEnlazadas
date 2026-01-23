@@ -84,4 +84,26 @@ add_executable(Sebastian_Jimenez_EjerciciosListasEnlazadas main.cpp
         ListaOrdenar.cpp
         ListaFiltrar.cpp
         ListaEstadisticas.cpp
-        ListaHistorial.cpp)
+        ListaHistorial.cpp
+        ListaEstudiantes2.cpp
+        Estudiante2.cpp
+        Reserva2.cpp
+        ListaReservas2.cpp
+        ListaFacturas2.h
+        LineaFactura.h
+        LineaFactura.cpp
+        ListaFacturas2.cpp
+        Factura2.cpp
+        ListaEmpleados2.cpp
+        Empleado2.cpp
+        ListaCursos2.cpp
+        Curso2.cpp
+        Transaccion2.cpp
+        ListaTransacciones2.cpp
+        ListaProyectos.cpp
+        Tarea.cpp
+        Proyecto.cpp
+        Entrada.cpp
+        Evento.cpp
+        ListaEntradas.cpp
+        ListaEventos.cpp)
